@@ -1,0 +1,207 @@
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('./fonts/TTLakes/TTLakesCondensed-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('./fonts/TTLakes/TTLakes-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal; 
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'TT Lakes', sans-serif;
+    font-size: 16px;
+    color: #333;
+    max-width: 100vw;
+    overflow-x: hidden;
+    overflow-y: scroll; 
+    box-sizing: border-box;
+}
+
+body {
+background-color: #FFFFFF;
+max-width: 320px;
+max-height: 1024px;
+box-shadow: 16px 0px 52px 0px #0E185033;
+}
+
+.header {
+  max-width: 320px; 
+}
+
+.header__container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%; 
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 25px;
+} 
+
+.header__button {
+  background: transparent;
+  border: none;
+}
+
+.header__button-logo {
+    margin-left: 16px; 
+}
+
+.header__button-checkstatus {
+    margin-left: 45px;
+}
+
+.menu-container {
+   width: 222px;
+}
+
+.menu__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu__button {
+    font-family: TT Lakes;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    color: #1B1C21;
+    background: none;
+    outline: none;
+    border: none; 
+    margin: 16px; 
+    padding-left: 24px; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative; 
+}
+
+.menu__button--active {
+    color: #7E7E82;
+}
+
+.menu__button--active::before { 
+    content: '';
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 32px;
+    background-color: #41F6D7;
+    border-radius: 2px;
+}
+
+.menu__list:hover .menu__button--active {
+    color: #1B1C21; 
+}
+
+.menu__list:hover .menu__button--active::before {
+    content: none; 
+}
+
+.menu__list:hover .menu__button:hover {
+    color: #7E7E82 !important; 
+}
+
+.menu__list:hover .menu__button:hover::before {
+    content: ''; 
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 32px;
+    background-color: #41F6D7;
+    border-radius: 2px;
+}
+
+
+.footer {
+  width: 100%;
+  max-width: 320px; 
+  padding: 0px 25px; 
+  box-sizing: border-box;
+  margin: 0 auto;  
+}
+
+.footer__container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%; 
+  box-sizing: border-box;
+  margin-top: 200px;
+  padding: 0;
+} 
+
+.footer__button {
+  background: transparent;
+  border: none;
+}
+ 
+.footer__email {
+font-family: TT Lakes;
+font-weight: 500;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: -0.2px;
+margin-right: 25px;
+} 
+
+.footer__phone {
+font-family: TT Lakes;
+font-weight: 700;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: -0.6px;
+margin-right: 25px;
+}
+
+.footer__language {
+margin-top: 70px; 
+}
+
+.language-switcher__btn {
+    color: #1B1C21; 
+    background: none;
+    outline: none;
+    border: none; 
+    margin: 0;
+    padding: 0px 8px;
+    padding-bottom: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+}
+
+.language-switcher:hover .language-switcher__btn {
+    color: #1B1C21;
+}
+
+.language-switcher:hover .language-switcher__btn:hover {
+    color: #7E7E82 !important;
+}
+
+.language-switcher__btn:first-child {
+    color: #7E7E82 !important;
+}
+
+.language-switcher:hover .language-switcher__btn:first-child:not(:hover) {
+    color: #1B1C21 !important;
+}
+
+.language-switcher:not(:hover) .language-switcher__btn:first-child {
+    color: #7E7E82 !important;
+}
+
